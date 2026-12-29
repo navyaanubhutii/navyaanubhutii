@@ -17,10 +17,10 @@ I learn best by building, breaking, debugging and trying again. And yes, I love 
 
 ## Projects & experiments
 
-| Project | What it does |
+| Project | Focus |
 | --- | --- |
-| [**VeriScope**](https://github.com/suryakrishna17/Veriscope) / [AICTE-VERITAS](https://github.com/navyaanubhutii/AICTE-VERITAS) | Document validation and regulatory-compliance verification |
-| [**Indriya**](https://github.com/d3vSoup/Indriya) / Shikshit Bharat · Inclusia | Inclusive learning for Deaf and Blind students through ISL, Braille input and text-to-speech |
+| [**VeriScope**](https://github.com/suryakrishna17/Veriscope) / [AICTE-VERITAS](https://github.com/navyaanubhutii/AICTE-VERITAS) | Document-validation and regulatory-compliance project concept |
+| [**Indriya**](https://github.com/d3vSoup/Indriya) / Shikshit Bharat | Inclusive learning for Deaf and Blind students through ISL, Braille input and text-to-speech |
 | [**SALVATORE**](https://github.com/jaykrtech/salvatore-url-analyzer) | Mobile URL risk analysis and visual safety feedback |
 | [**Light for Volunteer**](https://github.com/org-amaanitvam/light-for-volunteer) | Community engagement and volunteer management |
 | [**HAVEN**](https://github.com/navyaanubhutii/HAVEN) | AI-powered home inventory companion |
@@ -36,14 +36,7 @@ I learn best by building, breaking, debugging and trying again. And yes, I love 
 - **Also exploring:** SQL, React Native, Expo, REST APIs
 - **Always learning:** AI-powered tools, thoughtful software design and accessibility
 
-## GitHub activity
-
-<div align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=navyaanubhutii&amp;show_icons=true&amp;hide_border=true&amp;theme=rose_pine&amp;rank_icon=github" alt="GitHub stats"/>
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=navyaanubhutii&amp;layout=compact&amp;hide_border=true&amp;theme=rose_pine" alt="Most-used languages"/>
-</div>
-
-## Feed my little coding companion 🐈
+## GitHub activity · Feed my little coding companion 🐈
 
 <div align="center">
   <img src="assets/contribution-snacks.svg" alt="My cat eats one fish-shaped snack for every active day in my public GitHub contribution calendar." width="100%"/>
