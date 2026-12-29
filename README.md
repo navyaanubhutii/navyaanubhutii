@@ -26,9 +26,9 @@ I learn best by building, breaking, debugging and trying again. And yes, I love 
 
 <div align="center">
 
-<a href="https://github.com/navyaanubhutii/Inclusia"><img src="assets/spotlight-inclusia.svg" width="88%" alt="Inclusia — accessibility-first learning platform. Explore the project on GitHub."/></a>
+<a href="https://inclusia-seven.vercel.app/"><img src="assets/spotlight-inclusia.svg" width="88%" alt="Inclusia — accessibility-first learning platform. Open the live demo."/></a>
 
-### [**Inclusia — A classroom where every learner belongs**](https://github.com/navyaanubhutii/Inclusia)
+### [**Inclusia — A classroom where every learner belongs**](https://inclusia-seven.vercel.app/)
 
 **My flagship project:** an accessibility-first learning platform designed to make classroom experiences more inclusive for blind and deaf learners, while giving teachers tools to support every student.
 
