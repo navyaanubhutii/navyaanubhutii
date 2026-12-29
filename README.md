@@ -48,7 +48,11 @@ I learn best by building, breaking, debugging and trying again. And yes, I love 
 
 - **CS foundations:** data structures, object-oriented programming, databases and computer networks
 - **App development:** React Native, Expo, REST APIs and accessible interface design
-- **Workflow automation:** UiPath, registration workflows and workflow testing
+- **Workflow automation & low-code:** UiPath, Mendix, registration workflows and workflow testing
+
+## Learning milestones 🐾
+
+- **Mendix Rapid Developer Certification** — Mendix · October 2026 · [LinkedIn](https://www.linkedin.com/in/navya-anubhuti-554476199/)
 
 ## GitHub activity · Feed my little coding companion 🐈
 
