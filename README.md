@@ -6,6 +6,7 @@
 
 <a href="https://www.linkedin.com/in/navya-anubhuti-554476199/"><img src="https://img.shields.io/badge/LinkedIn-Connect-d88ca0?style=flat-square&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
 <a href="https://github.com/navyaanubhutii?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-72566f?style=flat-square&logo=github&logoColor=white" alt="Explore my repositories"/></a>
+<a href="https://haven-chi-lac.vercel.app/"><img src="https://img.shields.io/badge/HAVEN-Live%20demo-28614c?style=flat-square" alt="Open HAVEN"/></a>
 
 </div>
 
@@ -41,11 +42,17 @@ I learn best by building, breaking, debugging and trying again. And yes, I love 
 
 </div>
 
-## Also on my workbench 🐾
+## Also featured · HAVEN
 
-<div align="center">
-  <a href="https://github.com/navyaanubhutii/HAVEN"><img src="assets/spotlight-haven.svg" width="65%" alt="HAVEN — AI-powered home inventory companion. View project."/></a>
-</div>
+[![HAVEN — animated grocery receipt and cat. Open the live app.](assets/haven-live.svg)](https://haven-chi-lac.vercel.app/)
+
+I built **HAVEN** around a question I keep coming back to at the grocery store. *Do we already have this at home?*
+
+Scan a receipt, check what’s on the shelf and plan meals around what you have. I built the receipt review step so people can correct names, prices and dates before anything enters their pantry.
+
+**Built with** React · TypeScript · FastAPI · Tesseract · Supabase PostgreSQL
+
+[**Try HAVEN as a guest ↗**](https://haven-chi-lac.vercel.app/) · [Source & setup](https://github.com/navyaanubhutii/HAVEN) · [Build checks](https://github.com/navyaanubhutii/HAVEN/actions/workflows/quality.yml)
 
 ## Projects & experiments
 
@@ -55,7 +62,6 @@ I learn best by building, breaking, debugging and trying again. And yes, I love 
 | [**Indriya**](https://github.com/d3vSoup/Indriya) / Shikshit Bharat | Inclusive learning for Deaf and Blind students through ISL, Braille input and text-to-speech |
 | [**SALVATORE**](https://github.com/jaykrtech/salvatore-url-analyzer) | Mobile URL risk analysis and visual safety feedback |
 | [**Light for Volunteer**](https://github.com/org-amaanitvam/light-for-volunteer) | Community engagement and volunteer management |
-| [**HAVEN**](https://github.com/navyaanubhutii/HAVEN) | AI-powered home inventory companion |
 | [**Emergency Assistance**](https://github.com/navyaanubhutii/emergency-assistance-pwa) / CareLink | Accessible emergency support and family assistance |
 | [**Eventella**](https://github.com/navyaanubhutii/evantella) | Exploring event-related experiences |
 
