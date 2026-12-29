@@ -14,7 +14,7 @@ text{font-family:Arial,sans-serif;fill:#483246}.tiny{font-size:16px;letter-spaci
 <text x="56" y="62" class="tiny">PROJECT SPOTLIGHT</text>
 <text x="49" y="166" style="font: bold 109px Georgia,serif;letter-spacing:-4px">HAVEN</text>
 <text x="55" y="216" style="font:italic 32px Georgia,serif">Your home, remembered.</text>
-<text x="57" y="279" class="tiny">OPEN LIVE DEMO  ↗</text>
+<text x="57" y="279" class="tiny">OPEN LIVE DEMO</text><path d="M254 279l12 -12m-11 0h11v11" stroke="#884563" stroke-width="2" fill="none"/>
 <ellipse cx="806" cy="278" rx="213" ry="13" fill="#071e1a" opacity=".18"/>
 <g transform="rotate(-8 698 165)"><path d="M607 52h177v215l-15 -9 -15 9 -15 -9 -15 9 -15 -9 -15 9 -15 -9 -15 9 -15 -9 -15 9 -15 -9 -12 9Z" fill="#fffbee"/>
 <path d="M628 86h76m-76 22h130m-130 89h130" stroke="#a29d87" stroke-width="3" stroke-dasharray="6 3"/>
