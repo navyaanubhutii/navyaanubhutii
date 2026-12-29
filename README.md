@@ -1,93 +1,60 @@
 <div align="center">
 
-# Hi, I'm Navya Anubhuti 👋
+<img src="assets/hello-cat.svg" alt="Hi, I'm Navya Anubhuti — an animated peach-colored cat welcomes you!" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3200&pause=800&color=E6A4B4&center=true&vCenter=true&width=760&lines=CSE+undergrad+%40+BMSCE;Building+projects+one+commit+at+a+time;Interested+in+AI%2C+full-stack+development+%26+accessible+tech;Curious+mind%2C+builder+at+heart" alt="Typing SVG" />
+**CSE undergraduate · B.M.S. College of Engineering, Bengaluru**
 
-<p>
-  <a href="https://github.com/navyaanubhutii"><img src="https://img.shields.io/badge/GitHub-navyaanubhutii-24292f?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://www.linkedin.com/in/navya-anubhuti-554476199/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-</p>
-
-**CSE undergraduate @ B.M.S. College of Engineering, Bengaluru**
+<a href="https://www.linkedin.com/in/navya-anubhuti-554476199/"><img src="https://img.shields.io/badge/LinkedIn-Connect-d88ca0?style=flat-square&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
+<a href="https://github.com/navyaanubhutii?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-72566f?style=flat-square&logo=github&logoColor=white" alt="Explore my repositories"/></a>
 
 </div>
-
----
 
 ## About me
 
-I'm a Computer Science and Engineering undergraduate who enjoys learning by building things. I like taking an idea from a rough concept to a working application, figuring out how the pieces fit together, and improving it through testing and collaboration.
+Hi! I'm Navya, a computer science undergraduate who loves turning ideas into things that actually work. I'm drawn to **AI, full-stack development, accessibility and digital safety** — especially technology that makes someone's life a little easier.
 
-I'm especially interested in projects that solve practical problems, make technology easier to use, or help people access information and services.
+I learn best by building, breaking, debugging and trying again. And yes, I love cats. 🐾
 
-## What I'm passionate about
+## Projects & experiments
 
-- 💻 Full-stack development and building useful applications
-- 🧠 AI-powered tools and intelligent workflows
-- ♿ Inclusive and accessible technology
-- 🔐 Trust, safety, and document or URL analysis
-- 🧩 Problem-solving, learning core CS concepts, and exploring new tools
-- 🐈 Cats, especially the kind that chase yarn across a room
-
-```text
-currently learning: by building, breaking, debugging, and trying again
-interested in:      software that is useful, thoughtful, and accessible
-```
-
-## Projects
-
-| Project | About |
+| Project | What it does |
 | --- | --- |
-| **VeriScope / AICTE-VERITAS** | A document-validation and regulatory-compliance project concept for checking application information, identifying anomalies, and supporting verification workflows. |
-| **Indriya / Shikshit Bharat** | An inclusive learning project focused on supporting Deaf and Blind learners through features such as Indian Sign Language support, Braille input, and text-to-speech. |
-| **SALVATORE — URL Analyzer** | A URL-analysis project exploring ways to help users assess suspicious or potentially unsafe links. |
-| **Light for Volunteer** | A volunteer platform with profile, dashboard, and community-engagement features. |
-| **CareLink / Emergency Assistance** | Health, family, and emergency-support app concepts focused on making important help and information easier to access. |
-| **Eventella** | A project exploring event-related features and experiences. |
-| **HAVEN** | A project in my GitHub portfolio that I'm continuing to develop. |
+| [**VeriScope**](https://github.com/suryakrishna17/Veriscope) / [AICTE-VERITAS](https://github.com/navyaanubhutii/AICTE-VERITAS) | Document validation and regulatory-compliance verification |
+| [**Indriya**](https://github.com/d3vSoup/Indriya) / Shikshit Bharat · Inclusia | Inclusive learning for Deaf and Blind students through ISL, Braille input and text-to-speech |
+| [**SALVATORE**](https://github.com/jaykrtech/salvatore-url-analyzer) | Mobile URL risk analysis and visual safety feedback |
+| [**Light for Volunteer**](https://github.com/org-amaanitvam/light-for-volunteer) | Community engagement and volunteer management |
+| [**HAVEN**](https://github.com/navyaanubhutii/HAVEN) | AI-powered home inventory companion |
+| [**Emergency Assistance**](https://github.com/navyaanubhutii/emergency-assistance-pwa) / CareLink | Accessible emergency support and family assistance |
+| [**Eventella**](https://github.com/navyaanubhutii/evantella) | Exploring event-related experiences |
 
-## Tech I'm working with
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=c,java,python,js,html,css,react,nodejs,express,git,github,vscode,mongodb,postgres,firebase&perline=8" alt="Languages and tools"/>
-</div>
-
-- **Languages:** C, Java, Python, JavaScript, SQL
-- **Frontend & app development:** React, React Native, Expo
-- **Backend:** Node.js, Express, REST APIs
-- **Databases & services:** MongoDB, PostgreSQL, Firebase, Supabase
-- **Developer tools:** Git, GitHub, VS Code
-
-I'm still learning, so this stack reflects tools I've used or explored across coursework and projects—not a claim of expertise in every one.
-
-## A little personality in my contribution graph 🧶
+## My toolbox
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/navyaanubhutii/navyaanubhutii/cat-animation/cat-yarn.svg" alt="Cat chasing a yarn ball across the contribution graph"/>
+  <img src="https://skillicons.dev/icons?i=c,java,python,js,html,css,react,nodejs,express,mongodb,postgres,firebase,supabase,git,github,vscode&perline=8" alt="C, Java, Python, JavaScript, HTML, CSS, React, Node.js, Express, MongoDB, PostgreSQL, Firebase, Supabase, Git, GitHub and VS Code"/>
 </div>
 
-<p align="center">
-  <sub>One commit at a time. One yarn ball at a time. 🐈</sub>
-</p>
-
-
+- **Also exploring:** SQL, React Native, Expo, REST APIs
+- **Always learning:** AI-powered tools, thoughtful software design and accessibility
 
 ## GitHub activity
 
 <div align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=navyaanubhutii&show_icons=true&hide_border=true&theme=rose_pine&rank_icon=github" alt="GitHub stats"/>
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=navyaanubhutii&layout=compact&hide_border=true&theme=rose_pine" alt="Most-used languages"/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=navyaanubhutii&amp;show_icons=true&amp;hide_border=true&amp;theme=rose_pine&amp;rank_icon=github" alt="GitHub stats"/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=navyaanubhutii&amp;layout=compact&amp;hide_border=true&amp;theme=rose_pine" alt="Most-used languages"/>
 </div>
 
+## Feed my little coding companion 🐈
+
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=navyaanubhutii&hide_border=true&theme=rose_pine" alt="GitHub streak"/>
+  <img src="assets/contribution-snacks.svg" alt="My cat eats one fish-shaped snack for every active day in my public GitHub contribution calendar." width="100%"/>
 </div>
+
+<p align="center"><sub>One active day = one snack. More coding, more happy cat.</sub></p>
 
 ---
 
 <div align="center">
 
-*Curious by nature. Building as I learn.* ✨
+*Curious by nature. Building as I learn.*
 
 </div>
