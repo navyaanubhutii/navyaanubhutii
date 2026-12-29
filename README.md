@@ -2,7 +2,7 @@
 
 <img src="assets/hello-cat.svg" alt="Hi, I'm Navya Anubhuti — an animated peach-colored cat welcomes you!" width="100%"/>
 
-**CSE undergraduate · B.M.S. College of Engineering, Bengaluru**
+**Computer Science & Engineering undergraduate @ BMSCE · Building accessible, useful technology**
 
 <a href="https://www.linkedin.com/in/navya-anubhuti-554476199/"><img src="https://img.shields.io/badge/LinkedIn-Connect-d88ca0?style=flat-square&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
 <a href="https://github.com/navyaanubhutii?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-72566f?style=flat-square&logo=github&logoColor=white" alt="Explore my repositories"/></a>
@@ -11,7 +11,7 @@
 
 ## About me
 
-Hi! I'm Navya, a computer science undergraduate who loves turning ideas into things that actually work. I'm drawn to **AI, full-stack development, accessibility and digital safety** — especially technology that makes someone's life a little easier.
+Hi! I'm Navya Anubhuti, a Computer Science & Engineering undergraduate at B.M.S. College of Engineering (BMSCE), Bengaluru, who loves turning ideas into things that actually work. I'm drawn to **AI, full-stack development, accessibility and digital safety** — especially technology that makes someone's life a little easier.
 
 I learn best by building, breaking, debugging and trying again. And yes, I love cats. 🐾
 
@@ -21,11 +21,30 @@ I learn best by building, breaking, debugging and trying again. And yes, I love 
 - **Useful AI** — intelligent assistance, document validation and everyday problem-solving.
 - **Connected applications** — thoughtful dashboards, mobile experiences and automation workflows.
 
-## On my workbench 🐾
+## Featured project · Inclusia 🌟
 
 <div align="center">
-  <a href="https://inclusia-seven.vercel.app/"><img src="assets/spotlight-inclusia.svg" width="48%" alt="Inclusia — accessible learning platform. Open live demo."/></a>
-  <a href="https://github.com/navyaanubhutii/HAVEN"><img src="assets/spotlight-haven.svg" width="48%" alt="HAVEN — AI-powered home inventory companion. View project."/></a>
+
+<a href="https://github.com/navyaanubhutii/Inclusia"><img src="assets/spotlight-inclusia.svg" width="88%" alt="Inclusia — accessibility-first learning platform. Explore the project on GitHub."/></a>
+
+### [**Inclusia — A classroom where every learner belongs**](https://github.com/navyaanubhutii/Inclusia)
+
+**My flagship project:** an accessibility-first learning platform designed to make classroom experiences more inclusive for blind and deaf learners, while giving teachers tools to support every student.
+
+**What it brings together:** audio-first lessons and a six-dot Braille keyboard · visual learning and Indian Sign Language vocabulary support · built-in lessons and quizzes · a teacher dashboard for classroom materials, assignments and student progress.
+
+**Built with:** React, TypeScript, Python, FastAPI and PostgreSQL.
+
+[**Explore the source code**](https://github.com/navyaanubhutii/Inclusia) · [**Try the live demo**](https://inclusia-seven.vercel.app/) · [**Blind Mode**](https://inclusia-seven.vercel.app/blind) · [**Deaf Mode**](https://inclusia-seven.vercel.app/deaf)
+
+<sub>Inclusia is a working educational prototype; its ISL vocabulary aids are not a substitute for fluent sign-language interpretation.</sub>
+
+</div>
+
+## Also on my workbench 🐾
+
+<div align="center">
+  <a href="https://github.com/navyaanubhutii/HAVEN"><img src="assets/spotlight-haven.svg" width="65%" alt="HAVEN — AI-powered home inventory companion. View project."/></a>
 </div>
 
 ## Projects & experiments
