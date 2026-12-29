@@ -15,6 +15,19 @@ Hi! I'm Navya, a computer science undergraduate who loves turning ideas into thi
 
 I learn best by building, breaking, debugging and trying again. And yes, I love cats. 🐾
 
+### What I'm exploring
+
+- **Accessible experiences** — keyboard-first interaction, Braille, speech and inclusive interfaces.
+- **Useful AI** — intelligent assistance, document validation and everyday problem-solving.
+- **Connected applications** — thoughtful dashboards, mobile experiences and automation workflows.
+
+## On my workbench 🐾
+
+<div align="center">
+  <a href="https://inclusia-seven.vercel.app/"><img src="assets/spotlight-inclusia.svg" width="48%" alt="Inclusia — accessible learning platform. Open live demo."/></a>
+  <a href="https://github.com/navyaanubhutii/HAVEN"><img src="assets/spotlight-haven.svg" width="48%" alt="HAVEN — AI-powered home inventory companion. View project."/></a>
+</div>
+
 ## Projects & experiments
 
 | Project | Focus |
@@ -33,12 +46,15 @@ I learn best by building, breaking, debugging and trying again. And yes, I love 
   <img src="https://skillicons.dev/icons?i=c,java,python,js,html,css,react,nodejs,express,mongodb,postgres,firebase,supabase,git,github,vscode&perline=8" alt="C, Java, Python, JavaScript, HTML, CSS, React, Node.js, Express, MongoDB, PostgreSQL, Firebase, Supabase, Git, GitHub and VS Code"/>
 </div>
 
-- **Also exploring:** SQL, React Native, Expo, REST APIs
-- **Always learning:** AI-powered tools, thoughtful software design and accessibility
+- **CS foundations:** data structures, object-oriented programming, databases and computer networks
+- **App development:** React Native, Expo, REST APIs and accessible interface design
+- **Workflow automation:** UiPath, registration workflows and workflow testing
 
 ## GitHub activity · Feed my little coding companion 🐈
 
 <div align="center">
+  <img src="assets/coding-rhythm.svg" alt="Coding rhythm: longest active streak, busiest month and monthly contributions, based on my public GitHub calendar." width="100%"/>
+  <br/><br/>
   <img src="assets/contribution-snacks.svg" alt="My cat eats one fish-shaped snack for every active day in my public GitHub contribution calendar." width="100%"/>
 </div>
 

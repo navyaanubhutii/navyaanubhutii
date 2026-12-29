@@ -212,6 +212,64 @@ def snack_graph(days):
 </svg>'''
 
 
+def activity_diary(days):
+    """A self-contained, accessible monthly contribution summary."""
+    end = date.fromisoformat(max(days))
+    last_month = end.year * 12 + end.month - 1
+    month_ids = list(range(last_month - 11, last_month + 1))
+    totals = {key: 0 for key in month_ids}
+    longest = run = 0
+    previous = None
+    for iso, count in sorted(days.items()):
+        day = date.fromisoformat(iso)
+        key = day.year * 12 + day.month - 1
+        if key in totals:
+            totals[key] += count
+        if count:
+            run = run + 1 if previous and day == previous + timedelta(days=1) else 1
+            longest = max(longest, run)
+        else:
+            run = 0
+        previous = day
+    peak = max(month_ids, key=lambda key: totals[key])
+    peak_count = totals[peak]
+    peak_name = f"{calendar.month_abbr[peak % 12 + 1]} {peak // 12}" if peak_count else "Not yet"
+    max_value = max(1, peak_count)
+    bars = []
+    monthly_desc = []
+    for i, key in enumerate(month_ids):
+        month = calendar.month_abbr[key % 12 + 1]
+        year = key // 12
+        count = totals[key]
+        x = 322 + i * 43
+        height = max(2, round(71 * count / max_value))
+        color = "#ffd2ad" if count and key == peak else "#df8e9b" if count else "#59465d"
+        monthly_desc.append(f"{month} {year}: {count}")
+        bars.append(f'<g><title>{month} {year}: {count} contributions</title><rect x="{x}" y="{146-height}" width="25" height="{height}" rx="5" fill="{color}"/><text x="{x+12.5}" y="162" fill="#dfc7dc" font-size="10" text-anchor="middle">{month}</text>' + (f'<text x="{x+12.5}" y="{140-height}" font-size="10" text-anchor="middle" fill="#fff3e6">{count}</text>' if count else '') + '</g>')
+    days_word = 'day' if longest == 1 else 'days'
+    peak_text = f"{peak_count} contribution{'s' if peak_count != 1 else ''}"
+    description = escape(f"Longest activity streak: {longest} {days_word}. Busiest month: {peak_name}, {peak_text}. Monthly contributions: {', '.join(monthly_desc)}. Public contribution calendar, ending {end}.")
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="872" height="200" viewBox="0 0 872 200" role="img" aria-labelledby="title desc">
+<title id="title">Coding rhythm</title><desc id="desc">{description}</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2f253b"/><stop offset="1" stop-color="#443246"/></linearGradient></defs>
+<rect x="1" y="1" width="870" height="198" rx="19" fill="url(#bg)" stroke="#785d77"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+  <text x="26" y="30" fill="#fff5e9" font-size="19" font-weight="700">Coding rhythm</text>
+  <g transform="translate(274 27) rotate(-17)" fill="#e2a2b1" opacity=".8"><ellipse rx="8" ry="6"/><ellipse cx="-10" cy="-6" rx="3.8" ry="4.5"/><ellipse cx="-3.5" cy="-12" rx="3.7" ry="4.5"/><ellipse cx="4" cy="-12" rx="3.7" ry="4.5"/><ellipse cx="10" cy="-6" rx="3.7" ry="4.5"/></g>
+  <rect x="24" y="44" width="252" height="59" rx="11" fill="#4b3b51"/>
+  <text x="37" y="63" font-size="10" fill="#e6bfd0" letter-spacing="1.2">LONGEST ACTIVE STREAK</text>
+  <text x="36" y="90" fill="#fff3e6" font-size="24" font-weight="700">{longest} <tspan font-size="14" font-weight="400">{days_word}</tspan></text>
+  <rect x="24" y="111" width="252" height="59" rx="11" fill="#4b3b51"/>
+  <text x="37" y="130" font-size="10" fill="#e6bfd0" letter-spacing="1.2">BUSIEST MONTH</text>
+  <text x="36" y="153" font-size="19" fill="#ffd2ad" font-weight="700">{peak_name}</text><text x="261" y="155" text-anchor="end" font-size="11" fill="#dfc7dc">{peak_text}</text>
+  <text x="322" y="30" font-size="15" fill="#fff5e9" font-weight="600">Contributions by month</text>
+  <text x="847" y="30" text-anchor="end" font-size="10" fill="#dfc7dc">Last 12 calendar months</text>
+  <path d="M316 146H848" stroke="#76617a" stroke-width=".8"/>
+  {''.join(bars)}
+  <text x="847" y="185" text-anchor="end" font-size="10" fill="#dfc7dc">Public activity through {end:%b %d, %Y}</text>
+</g></svg>'''
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--snapshot", type=Path, help="Optional verified public calendar JSON (for bootstrap or tests)")
@@ -222,6 +280,7 @@ def main():
     (ROOT/"assets").mkdir(exist_ok=True)
     (ROOT/"assets"/"hello-cat.svg").write_text(header(), encoding="utf-8")
     (ROOT/"assets"/"contribution-snacks.svg").write_text(snack_graph(days), encoding="utf-8")
+    (ROOT/"assets"/"coding-rhythm.svg").write_text(activity_diary(days), encoding="utf-8")
 
 
 if __name__ == "__main__":
